@@ -1,0 +1,15 @@
+:root {
+  /* fonts */
+  --font-primery: 'DM Sans', sans-serif;
+  --font-secondary: 'Poppins', sans-serif;
+  --font-title: var(var(--font-secondary));
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  color: red;
+  font-family: var(--font-primery);
+}
