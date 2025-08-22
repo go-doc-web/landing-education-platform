@@ -2,14 +2,18 @@
   /* fonts */
   --font-primery: 'DM Sans', sans-serif;
   --font-secondary: 'Poppins', sans-serif;
-  --font-title: var(var(--font-secondary));
+  --font-title: var(--font-secondary);
 
   /* Colors */
+  --white: #ffffff;
   --beige: #fcd8ca;
+  --dark-green: #00353b;
 
   --banner-text-color: #4b5563;
+  --header-color: var(--dark-green);
 }
 
+/* Common */
 *,
 ::after,
 ::before {
@@ -30,6 +34,34 @@ p {
   padding: 0;
 }
 
+ul,
+ol {
+  list-style: none;
+  padding-left: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'DM Sans';
+  font-size: 1.6rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: calc(2.4rem / 1.6rem);
+  border-radius: 0.8rem;
+  cursor: pointer;
+}
+
+.btn-white {
+  background-color: var(--white);
+  border: 1px solid var(--white);
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -42,6 +74,15 @@ p {
   clip: rect(0 0 0 0);
   overflow: hidden;
 }
+
+.container {
+  max-width: 128rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+
+  margin: 0 auto;
+}
+/* End of Common */
 
 body {
   font-family: var(--font-primery);
@@ -67,7 +108,7 @@ body {
 .banner-icon {
   position: absolute;
   top: 50%;
-  right: 4rem;
+  right: 29.5rem;
   transform: translateY(-50%);
   width: 3.2rem;
   height: 3.2rem;
@@ -90,3 +131,51 @@ body {
 .banner.is-hidden {
   display: none;
 }
+/* Header */
+.header {
+  /* min-height: 7.2rem; */
+  padding-top: 1.1rem;
+  padding-bottom: 1.3rem;
+  background-color: var(--header-color);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+}
+
+.nav-list-link,
+.card-search-link,
+.card-cart-link {
+  color: var(--white);
+  font-size: 1.6rem;
+  line-height: calc(2.4rem / 1.6rem); /* 150% */
+  cursor: pointer;
+}
+
+.header-card {
+  display: flex;
+  align-items: center;
+
+  gap: 2.4rem;
+}
+
+.header-card-search,
+.header-card-cart {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.sing-up-btn {
+  padding: 1.3rem 2.5rem;
+}
+
+/* End ofHeader */
